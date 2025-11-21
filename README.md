@@ -20,6 +20,7 @@ Architecture Technique
 
 Le projet respecte les standards de développement logiciel (Clean Code) :
 
+```sh
 projet/
 ├── data/                   # Données sources (Fichiers métiers)
 │   ├── cours.yaml
@@ -34,6 +35,7 @@ projet/
 ├── tests/                  # Tests unitaires (Pytest)
 ├── main.py                 # Point d'entrée (Hybride CLI/Menu)
 └── setup_templates.py      # Utilitaire d'initialisation
+```
 
 Installation
 
