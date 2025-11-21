@@ -1,0 +1,29 @@
+formation:
+  titre: "Introduction à l'Automatisation Python"
+  code: "AUTO-PY-01"
+  date: "29/11/2025"
+  auteur: "Etudiant Motivé"
+
+description: "Ce module vise à enseigner les bases de la génération de documents automatisée."
+
+modules:
+  - nom: "Lecture de données"
+    details: "Utilisation de la librairie PyYAML pour parser des fichiers de configuration."
+  
+  - nom: "Templating"
+    details: "Utilisation de Jinja2 pour séparer la logique du design."
+
+  - nom: "Génération de documents"
+    details: "Création de documents Word et PDF à partir de templates."
+
+  - nom: "Personnalisation"
+    details: "Insertion dynamique de contenu dans les templates selon les données fournies."
+  
+  - nom: "Export"
+    details: "Génération finale en PDF et DOCX pour les livrables clients."
+  
+  - nom: "Automatisation"
+    details: "Création de scripts pour automatiser le processus de génération de documents."
+
+  - nom: "Bonnes pratiques"
+    details: "Structuration du code et gestion des erreurs pour des scripts robustes."

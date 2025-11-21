@@ -1,0 +1,23 @@
+{
+  "formation": {
+    "titre": "Introduction à l'Automatisation Python (JSON)",
+    "code": "AUTO-PY-JSON-01",
+    "date": "29/11/2025",
+    "auteur": "Etudiant Motivé"
+  },
+  "description": "Ce module démontre la capacité à traiter des données JSON pour générer des supports pédagogiques.",
+  "modules": [
+    {
+      "nom": "Format JSON",
+      "details": "Le format standard pour l'échange de données web."
+    },
+    {
+      "nom": "Parsing Python",
+      "details": "Utilisation du module natif 'json' pour charger les données."
+    },
+    {
+      "nom": "Génération PDF",
+      "details": "Transformation des objets Python (dict/list) en document PDF professionnel."
+    }
+  ]
+}
